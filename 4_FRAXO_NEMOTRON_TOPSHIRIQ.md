@@ -16,4 +16,13 @@ Fraxo stansiyasiga NVIDIA Nemotron'ni qo'shimcha AI provayder qilib ula. Javobla
 3. Fikrlash rejimi: so'rovda `"chat_template_kwargs": {"enable_thinking": true}` yoki `false`. Fikrlash tokenlari ham `max_tokens` ichiga kiradi, shuning uchun yoqilganda limitni katta qo'y.
 4. Xatolar: 429 da kutib qayta urin; 410 (model olib tashlangan) va 404 da `GET /v1/models` dan yangi nomni topishni ayt. Model nomlari sozlamada tursin.
 5. Mavjud AI'larni o'chirma. Nemotron tanlanadigan qo'shimcha variant bo'lsin.
-6. Oxirida bitta haqiqiy so'rov bilan sinab, natijani ko'rsat.
+6. Til tartibi: men o'zbekcha yozaman, tayyor kontent inglizcha chiqadi (AQSh auditoriyasi).
+   - Nemotron'ning rasmiy tillari orasida o'zbekcha yo'q. Fraxo'da o'zbekchani yaxshi biladigan AI bo'lsa, u avval mening matnimni aniq inglizcha topshiriqqa aylantirsin. Bo'lmasa, matnni to'g'ridan-to'g'ri Nemotron'ga yubor.
+   - Ishni boshlashdan oldin tushunilgan topshiriqni menga ko'rsat, xato bo'lsa tuzatay.
+   - Nemotron'ga tizim ko'rsatmasi: "The user may write in Uzbek. Always write the final content in natural American English. Never invent facts; mark anything uncertain with [VERIFY]."
+   - Natija ikki qismda chiqsin: inglizcha tayyor kontent va qisqa o'zbekcha izoh. Izohni ham imkon bo'lsa o'zbekchani biladigan AI yozsin.
+7. Nemotron'ga beriladigan vazifalar (Fraxo'da borlariga ula, yo'g'ini qo'shishdan oldin mendan so'ra):
+   - Ultra, fikrlash yoqilgan: video g'oyalari, ssenariy, ssenariy tanqidi, uzun matn tahlili.
+   - Lightning, fikrlash o'chirilgan: sarlavha variantlari, tavsif, teglar, qisqartirish.
+   - Super VL: muqova (thumbnail) va skrinshot tahlili.
+8. Oxirida bitta haqiqiy sinov: o'zbekcha mavzu ber, inglizcha sarlavha va kirish qismi chiqsin. Natijani ko'rsat.
