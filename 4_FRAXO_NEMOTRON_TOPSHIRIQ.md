@@ -26,3 +26,13 @@ Fraxo stansiyasiga NVIDIA Nemotron'ni qo'shimcha AI provayder qilib ula. Javobla
    - Lightning, fikrlash o'chirilgan: sarlavha variantlari, tavsif, teglar, qisqartirish.
    - Super VL: muqova (thumbnail) va skrinshot tahlili.
 8. Oxirida bitta haqiqiy sinov: o'zbekcha mavzu ber, inglizcha sarlavha va kirish qismi chiqsin. Natijani ko'rsat.
+
+## FreeLLMAPI o'rnatilgan bo'lsa
+
+Fraxo shu kompyuterda ishlasa, asosiy ulanish FreeLLMAPI bo'lsin, NVIDIA'ga to'g'ridan-to'g'ri ulanish zaxira bo'lib qolsin:
+
+- Manzil: `http://127.0.0.1:31415/v1`
+- Kalit: `FREELLMAPI_API_KEY` muhit o'zgaruvchisi
+- Modellar: `auto:smart` (ssenariy), `auto:fast` (sarlavha, teglar), `fusion` (tanqid va muhim ishlar: bir nechta model birga)
+- Javobdagi `X-Routed-Via` sarlavhasini ko'rsat, qaysi model javob bergani bilinsin.
+- Fraxo boshqa serverda ishlasa, bu manzil ishlamaydi. Unda faqat to'g'ridan-to'g'ri ulanishdan foydalan.
