@@ -1,5 +1,7 @@
 # Fraxo stansiyasiga Nemotron'ni ulash
 
+> **Eskirgan (2026-12-26).** Fraxo dvigateli kompyuterda emas, bulutda ishlashi aniqlandi. Bu faylni unga yubormang. Kompyuterdagi FreeLLMAPI'ni tekshirish uchun `7_freellmapi_tekshir.ps1` ni ishlating.
+
 Avval `3_nemotron_ulash.ps1` ni ishga tushirib, kalitni saqlang. Keyin kompyuterdagi Claude Code'da `fraxo` papkasini ochib, quyidagini yuboring.
 
 ---
